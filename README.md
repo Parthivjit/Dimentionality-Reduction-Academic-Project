@@ -1,8 +1,6 @@
-<h1 align="center">Team Analytics Avengers</h1>
 
 # Uncovering Academic Profiles via Dimensionality Reduction
 
-**Recommended GitHub Repository Name:** `Dimentionality_Reduction_Academic_Profiles_TMP`
 
 ## Brief Problem Statement
 Raw academic grade averages mask subtle **inter-disciplinary trade-offs**—such as strong quantitative aptitude in STEM paired with moderate difficulty in humanities, or high engagement in co-curricular electives alongside struggling core academics. This project applies **Z-score standardization (`StandardScaler`)**, **linear dimensionality reduction (PCA)**, and **non-linear manifold learning (t-SNE)** to an 8-subject student performance dataset (`math`, `science`, `cs`, `band`, `english`, `history`, `spanish`, `physed`) for 100 students. By compressing $\mathbb{R}^8 \rightarrow \mathbb{R}^2 / \mathbb{R}^3$ and benchmarking global variance capture against local neighborhood preservation, educators can transition from rigid GPA cutoffs to data-driven academic advising and targeted interventions.
